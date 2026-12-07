@@ -45,3 +45,20 @@ ps5.ico was created by Zacksly (Licensed under CC BY 3.0) - https://zacksly.itch
 
 The RomM Project
 July 28, 2024
+
+
+### Alternate Nintendo platform artwork (2026-12-07)
+
+- `snes-underground.ico`: unchanged copy of this directory's `satellaview.ico`.
+- `n64-underground.svg`: recolored from RomM's `n64.svg` in release 5.4.1;
+  controller geometry retained. Palette and style edits were AI-assisted.
+- `nes-underground.svg`: based on RomM's `nes.svg` in release 5.4.1, with a
+  traced, AI-assisted Nintendo Power-style faceplate from a supplied reference.
+  The faceplate wordmark is omitted.
+- `sgb.ico`: AI-generated Super Game Boy cartridge illustration based on supplied
+  hardware photographs and RomM icon style references, exported at 16, 32, 48,
+  64, 128 and 256 pixels. The hardware label branding is retained.
+
+Source assets: https://github.com/rommapp/romm/tree/5.4.1/frontend/assets/platforms
+These notes record provenance and modifications, not ownership of depicted marks
+or a new license for third-party reference artwork.
